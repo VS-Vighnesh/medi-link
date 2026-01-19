@@ -1,0 +1,63 @@
+[11-Jan-2026 07:45:56 UTC] Login attempt for: doctor@medilink.com
+[11-Jan-2026 07:45:56 UTC] User found: doctor@medilink.com | Role: doctor
+[11-Jan-2026 07:45:56 UTC] Password hash: $2y$12$LQv3c1yqBWVHx...
+[11-Jan-2026 07:45:56 UTC] Verifying password...
+[11-Jan-2026 07:45:57 UTC] Password verification result: FAILED
+[11-Jan-2026 07:45:57 UTC] Password verification FAILED for: doctor@medilink.com
+[11-Jan-2026 07:46:41 UTC] Login attempt for: sarah.doctor@medilink.com
+[11-Jan-2026 07:46:41 UTC] User found: sarah.doctor@medilink.com | Role: doctor
+[11-Jan-2026 07:46:41 UTC] Password hash: $2y$12$LQv3c1yqBWVHx...
+[11-Jan-2026 07:46:41 UTC] Verifying password...
+[11-Jan-2026 07:46:42 UTC] Password verification result: FAILED
+[11-Jan-2026 07:46:42 UTC] Password verification FAILED for: sarah.doctor@medilink.com
+[11-Jan-2026 07:47:02 UTC] Login attempt for: admin@medilink.com
+[11-Jan-2026 07:47:02 UTC] User found: admin@medilink.com | Role: admin
+[11-Jan-2026 07:47:02 UTC] Password hash: $2y$12$LQv3c1yqBWVHx...
+[11-Jan-2026 07:47:02 UTC] Verifying password...
+[11-Jan-2026 07:47:02 UTC] Password verification result: FAILED
+[11-Jan-2026 07:47:02 UTC] Password verification FAILED for: admin@medilink.com
+[11-Jan-2026 07:49:33 UTC] Login attempt for: admin@medilink.com
+[11-Jan-2026 07:49:33 UTC] User found: admin@medilink.com | Role: admin
+[11-Jan-2026 07:49:33 UTC] Password hash: $2y$12$/En3V6JfZny0f...
+[11-Jan-2026 07:49:33 UTC] Verifying password...
+[11-Jan-2026 07:49:33 UTC] Password verification result: SUCCESS
+[11-Jan-2026 07:49:33 UTC] Login successful for: admin@medilink.com as admin
+[11-Jan-2026 07:50:05 UTC] Login attempt for: patient@medilink.com
+[11-Jan-2026 07:50:05 UTC] User found: patient@medilink.com | Role: patient
+[11-Jan-2026 07:50:05 UTC] Password hash: $2y$12$/En3V6JfZny0f...
+[11-Jan-2026 07:50:05 UTC] Verifying password...
+[11-Jan-2026 07:50:06 UTC] Password verification result: SUCCESS
+[11-Jan-2026 07:50:06 UTC] Login successful for: patient@medilink.com as patient
+[11-Jan-2026 07:52:57 UTC] Login attempt for: rudra@patient.com
+[11-Jan-2026 07:52:57 UTC] User NOT found in database: rudra@patient.com
+[11-Jan-2026 07:53:16 UTC] Login attempt for: doctor@medilink.com
+[11-Jan-2026 07:53:16 UTC] User found: doctor@medilink.com | Role: doctor
+[11-Jan-2026 07:53:16 UTC] Password hash: $2y$12$LQv3c1yqBWVHx...
+[11-Jan-2026 07:53:16 UTC] Verifying password...
+[11-Jan-2026 07:53:16 UTC] Password verification result: FAILED
+[11-Jan-2026 07:53:16 UTC] Password verification FAILED for: doctor@medilink.com
+[13-Jan-2026 16:22:13 UTC] Login attempt for: doctor@medilink.com
+[13-Jan-2026 16:22:13 UTC] User found: doctor@medilink.com | Role: doctor
+[13-Jan-2026 16:22:13 UTC] Password hash: $2y$12$LQv3c1yqBWVHx...
+[13-Jan-2026 16:22:13 UTC] Verifying password...
+[13-Jan-2026 16:22:13 UTC] Password verification result: FAILED
+[13-Jan-2026 16:22:13 UTC] Password verification FAILED for: doctor@medilink.com
+[13-Jan-2026 16:23:35 UTC] Login attempt for: atharva@patient.com
+[13-Jan-2026 16:23:35 UTC] User NOT found in database: atharva@patient.com
+[13-Jan-2026 16:44:30 UTC] Login attempt for: atharva@patient.com
+[13-Jan-2026 16:45:18 UTC] Login attempt for: vedant@patient.com
+[13-Jan-2026 16:45:30 UTC] Login attempt for: atharva@patient.com
+[19-Jan-2026 15:58:33 UTC] Login failed - wrong password: doctor@medilink.com
+[19-Jan-2026 16:00:47 UTC] New user registered: rudra@doctor.com as patient
+[19-Jan-2026 16:01:03 UTC] Login successful: rudra@doctor.com as patient
+[19-Jan-2026 16:04:50 UTC] Login failed - wrong password: patient@medilink.com
+[19-Jan-2026 16:05:02 UTC] Login failed - user not found: rudra@patient.com
+[19-Jan-2026 16:05:10 UTC] Login successful: rudra@doctor.com as patient
+[19-Jan-2026 16:18:45 UTC] Login successful: patient@medilink.com as patient
+[19-Jan-2026 16:19:29 UTC] Login successful: patient@medilink.com as patient
+[19-Jan-2026 16:35:47 UTC] Login successful: doctor@medilink.com as doctor
+[19-Jan-2026 16:42:09 UTC] Login successful: doctor@medilink.com as doctor
+[19-Jan-2026 16:42:55 UTC] Login successful: patient@medilink.com as patient
+[19-Jan-2026 16:43:34 UTC] Login successful: admin@medilink.com as admin
+[19-Jan-2026 16:45:37 UTC] New user registered: atharva@doctor.com as patient
+[19-Jan-2026 16:45:49 UTC] Login successful: atharva@doctor.com as patient

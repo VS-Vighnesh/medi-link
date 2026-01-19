@@ -1,0 +1,27 @@
+# .htaccess
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # Redirect index.html to home.php
+    RewriteRule ^index\.html$ /home.php [R=301,L]
+    
+    # Set home.php as default
+    DirectoryIndex home.php index.php index.html
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes
+
+# Protect sensitive files
+<FilesMatch "^(config\.php|db\.php|auth\.php)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
